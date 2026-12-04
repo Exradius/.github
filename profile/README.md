@@ -1,6 +1,13 @@
-# Exradius
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Exradius/.github/main/brand/logo-dark.svg">
+    <img src="https://raw.githubusercontent.com/Exradius/.github/main/brand/logo-light.svg" alt="Exradius logo" width="96">
+  </picture>
+</p>
 
-Run AI coding agents on your own codebases, in isolated workstations on your own Kubernetes.
+<h1 align="center">Exradius</h1>
+
+<p align="center"><strong>Run AI coding agents on your own codebases, in isolated workstations on your own Kubernetes.</strong></p>
 
 A task names a project and an agent. Exradius reads the project's config repository, runs the
 agent in one hardened pod with the project's code, services and connections, and reports its
